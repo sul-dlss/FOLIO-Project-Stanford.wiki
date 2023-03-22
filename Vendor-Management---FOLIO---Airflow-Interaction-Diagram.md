@@ -1,7 +1,7 @@
 Diagram between the following Systems:
 - Vendor Management - New Rails app
-- FOLIO - Library Services Platform
-- Airflow - Workflow Management System
+- [FOLIO](https://www.folio.org/) - Library Services Platform
+- [Airflow](https://airflow.apache.org/) - Workflow Management System
 
 ```mermaid
 sequenceDiagram
