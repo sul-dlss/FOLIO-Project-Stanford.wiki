@@ -1,6 +1,6 @@
 Diagram between the following Systems:
 - Vendor Management - New Rails app
-- FOLIO - Library Management System
+- FOLIO - Library Services Platform
 - Airflow - Workflow
 
 ```mermaid
